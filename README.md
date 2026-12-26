@@ -1,4 +1,4 @@
-# Implementasi CNN Berbasis FPGA untuk Inspeksi Kualitas Kaleng Minuman
+# Implementasi CNN Berbasis FPGA untuk Inspeksi Kualitas Kaleng Minuman (Video Tutorial Perancangan SoC Nios V/c & Custom IP LED pada FPGA ada di paling bawah)
 
 **Disusun Oleh:**
 * **Nama:** Thomas Aquinas Nathaniel
