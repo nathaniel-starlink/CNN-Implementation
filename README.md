@@ -79,3 +79,13 @@ CNN-Implementation/
 ### 3. Laporan Sintesis & Timing (Intel Quartus Prime)
 ![Flow Summary Quartus](photos/5.%20Flow%20Summary.png)
 ![Fmax Summary Quartus](photos/6.%20Fmax%20Summary.png)
+
+# Tugas Video Tutorial Perancangan SoC Nios V/c & Custom IP LED pada FPGA 
+
+**Disusun Oleh:**
+* **Nama:** Thomas Aquinas Nathaniel
+* **NIM:** 101022330145
+* **Mata Kuliah:** Desain SoC dan FPGA
+Link Video :
+https://youtu.be/leNmuzZsBH4
+---
